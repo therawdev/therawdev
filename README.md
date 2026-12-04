@@ -11,7 +11,7 @@ I’m an application security researcher. I study how open-source software enfor
 
 ## Accepted reports without public advisories
 
-Maintainers accepted **48 additional reports** whose GitHub advisories were still private as of the 4 December 2026 public check.
+Maintainers accepted **48 additional reports** whose GitHub IDs had no public advisory as of 4 December 2026.
 
 | Last recorded status | Reports |
 | --- | ---: |
