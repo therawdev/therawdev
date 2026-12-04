@@ -1,14 +1,10 @@
-# Vishal Shukla
-
-**Application security · Vulnerability research · Coordinated disclosure**
+![Vishal Shukla — application security, vulnerability research, and coordinated disclosure](assets/research-header.png)
 
 I research how applications enforce authorization and trust boundaries, and work with maintainers to verify that fixes hold across related features.
 
 ## Public disclosures
 
-| Public advisories and disclosures | Projects | Distinct CVE IDs |
-| :---: | :---: | :---: |
-| **103** | **25** | **73** |
+![Disclosure portfolio: 103 public disclosures across 25 projects, with 73 distinct CVE IDs. Top projects by disclosures: Roxy-WI 18, MantisBT 17, FreeScout 12, IncidentRelay 9, and Backpack CRUD 8. The CVE Program has published 65 records, with 8 additional IDs listed in public GitHub advisories.](assets/disclosure-infographic.png)
 
 [**Browse the disclosure index →**](https://therawdev.github.io/security-disclosures/) · [View the source on GitHub](https://github.com/therawdev/security-disclosures/blob/main/index.md)
 
