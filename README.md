@@ -9,6 +9,17 @@ I’m an application security researcher. I study how open-source software enfor
   <img src="https://raw.githubusercontent.com/therawdev/therawdev/main/assets/disclosures-2026.png" alt="103 public disclosures across 25 projects, with 73 distinct CVE IDs through 4 December 2026. By publication month: March 2, April 12, May 29, June 21, July 7, August 12, September 9, November 11.">
 </picture>
 
+## Accepted reports without public advisories
+
+Maintainers accepted **48 additional reports** whose GitHub advisories were still private as of the 4 December 2026 public check.
+
+| Last recorded status | Reports |
+| --- | ---: |
+| Accepted and opened as draft | 8 |
+| Closed after acceptance | 40 |
+
+These statuses come from the 28 October 2026 GitHub snapshot.
+
 ## Selected critical advisories
 
 Each project below rated its advisory **Critical**. The links lead to the public findings and reporter credits.
@@ -26,5 +37,3 @@ Each project below rated its advisory **Critical**. The links lead to the public
 I publish as **Vishal Shukla**, **therawdev**, and **shukla304**. The archive includes shared credits. GeoServer, for example, lists **shukla304** as a co-reporter on its map-processing advisory. [GeoServer · CVE-2026-120701](https://github.com/geoserver/geoserver/security/advisories/GHSA-3x82-qq72-g4p3)
 
 Of the 73 distinct CVE IDs in the archive, 65 have published CVE Program records. Eight additional IDs appear in public GitHub advisories. [Full disclosure ledger](https://github.com/therawdev/security-disclosures/blob/main/index.md) · [therawdev credits](https://github.com/advisories?query=credit%3Atherawdev) · [shukla304 credits](https://github.com/advisories?query=credit%3Ashukla304)
-
-Retained GitHub records document 48 additional maintainer-accepted submissions with no public advisory under their GitHub IDs as of 4 December 2026.
