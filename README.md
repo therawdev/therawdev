@@ -1,6 +1,6 @@
 # Vishal Shukla
 
-I’m an application security researcher. I study how open-source software enforces permissions across accounts, tenants, and services. I also review fixes to see whether related operations enforce the same rules.
+I’m an security researcher. I study how open-source software enforces permissions across accounts, tenants, and services.
 
 [**Research portfolio ↗**](https://therawdev.github.io/security-disclosures/) · [**Search my disclosures ↗**](https://therawdev.github.io/security-disclosures/#archive)
 
@@ -18,7 +18,6 @@ Maintainers accepted **48 additional reports** whose GitHub IDs had no public ad
 | Accepted and opened as draft | 8 |
 | Closed after acceptance | 40 |
 
-These statuses come from the 28 October 2026 GitHub snapshot.
 
 ## Selected critical advisories
 
